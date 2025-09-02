@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Blog Post</title>
+    <link rel="stylesheet" href="./css/styles.css">
+
+</head>
+<body>
+    <nav id="navbar">
+        <div id="logo">Blog App</div>
+        <ul>
+            <li class="nav-items"><a href="index.html">Home</a></li>
+            <li class="nav-items"><a href="view.html">Blogs</a></li>
+        </ul>
+    </nav>
+    <section id="main">
+        <form>
+            <label for="title">Title</label><br>
+            <input type="text" id="title" name="title" required><br>
+            <label for="author">Author</label><br>
+            <input type="text" id="author" name="author" placeholder="Optional"><br>
+            <label for="content">Content</label><br>
+            <textarea id="content" name="content" required></textarea><br>
+            <button type="submit">Save</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2024 Blog App</p>
+    </footer>
+
+    <script src="./js/create.js"></script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+:root {
+    --text: #343a40;
+    --background: #f5f7f8;
+    --border: #dee2e6;
+    --title: #212529;
+    --button-bg: #495057;
+    --button-text: #dee2e6;
+    --card-bg: #f8f9fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+    max-width: 95%;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid var(--border);
+    background-color: var(--card-bg);
+    border-radius: 8px;
+}
+
+#navbar #logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--title);
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+#navbar .nav-items {
+    cursor: pointer;
+    padding: 0.5rem 0.75rem;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s, color 0.3s;
+}
+
+#navbar .nav-items:hover {
+    border-color: var(--button-bg);
+}
+
+#main {
+    margin: 2rem 0;
+    display: grid;
+    gap: 1.5rem;
+    flex: 1;
+}
+
+#main button{
+    width: fit-content;
+}
+/* 
+#post {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+} */
+
+.container {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+    margin-bottom: 0.5rem;
+}
+
+.container #content {
+    margin-bottom: 1rem;
+}
+
+#post:hover {
+    transform: translateY(-4px);
+}
+
+#post h2 {
+    color: var(--title);
+    margin-bottom: 0.5rem;
+}
+
+#post-detail {
+    font-size: 0.9rem;
+    color: gray;
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+#post p {
+    margin-bottom: 1rem;
+}
+
+form {
+    background-color: var(--card-bg);
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 70%;
+    margin: 1rem auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    font-weight: bold;
+    margin-bottom: 0.2rem;
+    color: var(--title);
+}
+
+form input[type="text"],
+form textarea {
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+form button[type="submit"] {
+    width: fit-content;
+    padding: 0.7rem 1.5rem;
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button {
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #343a40;
+    transform: scale(1.02);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    color: gray;
+    border-top: 1px solid var(--border);
+    background-color: var(--card-bg);
+
+}
